@@ -1,5 +1,5 @@
 # 💫 About Me:
-Davis Wilson is an aspiring Data Analyst with hands-on experience in data cleaning, exploratory data analysis, SQL querying, and dashboard development. He has worked with Python, Pandas, NumPy, MySQL, Power BI, DAX, and Excel to analyze real-world datasets and generate business insights. His key projects include Netflix Content Analytics and a Flipkart Sales Performance & Customer Analytics Dashboard, where he performed data preprocessing, KPI analysis, SQL-based analysis, and interactive Power BI dashboard development. He is currently pursuing a B.Tech in Computer Science & Engineering (AIML) and is seeking an entry-level Data Analyst opportunity.
+Davis Wilson I am continuously improving my analytical, technical, and problem-solving skills and looking for an entry-level Data Analyst/Data Analytics opportunity where I can learn, contribute, and grow as a professional.
 
 
 ## 🌐 Socials:
