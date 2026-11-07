@@ -1,14 +1,12 @@
-# 💫 About Me:
-Davis Wilson I am continuously improving my analytical, technical, and problem-solving skills and looking for an entry-level Data Analyst/Data Analytics opportunity where I can learn, contribute, and grow as a professional.
+# 💫 About Me
+I'm Davis Wilson, a Data Analyst (B.Tech CSE - AIML, Class of 2026) who turns raw data into business insights using SQL, Python and Power BI. I build end-to-end analytics projects, from data cleaning and SQL analysis to interactive dashboards.
 
+## 🌐 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davis-wilson-3059b0444) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:davis.wilson.analytics@gmail.com)
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_davis_wilson_09) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/davis-wilson-95b76a340) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:davis.wilson.analytics@gmail.com) 
+## 💻 Tech Stack
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-[![](https://komarev.com/ghpvc/?username=DataWithDavis&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📊 Projects
+- **[Flipkart Sales Performance Dashboard](https://github.com/DataWithDavis/Flipkart-Sale-Perfromance-Dashboard)** - Analyzed 113,000 orders with SQL, Python and Power BI; found two categories drove 61% of total sales.
+- **[Netflix Content Analysis](https://github.com/DataWithDavis/Netflix-Content-Analysis)** - End-to-end analysis of Netflix's catalog using Python, MySQL and Power BI.
