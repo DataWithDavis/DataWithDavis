@@ -10,4 +10,4 @@ I'm Davis Wilson, a Data Analyst (B.Tech CSE - AIML, Class of 2026) who turns ra
 ## 📊 Projects
 - **[CreditLens: Credit Risk & Loan Repayment Analytics](https://github.com/DataWithDavis/Credit-Risk-Loan-Repayment-Analytics)** - Analyzed 82,000 bank loans in Python; found long-term loans default at 40.6% vs 23.3% and fixed a hidden credit-score error.
 - **[Flipkart Sales Performance Dashboard](https://github.com/DataWithDavis/Flipkart-Sales-Performance-Dashboard)** - Analyzed 113,000 orders with SQL, Python and Power BI; found two categories drove 61% of total sales.
-- **[Netflix Content Analysis](https://github.com/DataWithDavis/Netflix-Content-Analysis)** - End-to-end analysis of Netflix's catalog using Python, MySQL and Power BI.
+- **[Netflix Content Analysis](https://github.com/DataWithDavis/Netflix-Content-Analysis)** - Analyzed 8,807 titles with Python, MySQL and Power BI; found TV shows' share of new additions rose every year since 2018 (25% to 34%).
