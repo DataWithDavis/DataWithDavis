@@ -25,7 +25,7 @@ I take messy data, check it properly, and turn it into answers a business can ac
 
 ---
 
-## Featured project
+## Projects
 
 ### [E-commerce Sales Analysis](https://github.com/DataWithDavis/Ecommerce-sales-analysis) · Python + Power BI
 
@@ -37,6 +37,17 @@ I take messy data, check it properly, and turn it into answers a business can ac
 - Caught a data-cleaning bug (a hidden space splitting one category in two) by checking Python against Power BI.
 
 [![E-commerce dashboard](https://raw.githubusercontent.com/DataWithDavis/Ecommerce-sales-analysis/main/images/powerbi_dashboard.png)](https://github.com/DataWithDavis/Ecommerce-sales-analysis)
+
+### [Olist E-commerce Analysis](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis) · SQL + Python + Power BI
+
+I wanted to know why customers of a Brazilian online marketplace leave bad reviews, so I went through about 100,000 of their orders in MySQL and Python and built a Power BI dashboard from it.
+
+- **Late deliveries are a big problem.** The average review drops from 4.3 stars to 2.3 when an order comes late.
+- **It's not just far-away customers.** I compared orders inside the same state and the gap was still there.
+- **Hardly anyone comes back.** Only 3% order a second time, and it's even less likely if their first order was late.
+- **I almost got the late orders wrong.** The promised date was saved as midnight, so 1,292 orders that arrived on the right day looked late. I caught it and fixed it.
+
+[![Olist Power BI dashboard](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis/raw/main/images/dashboard_delivery.png)](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis)
 
 ---
 
