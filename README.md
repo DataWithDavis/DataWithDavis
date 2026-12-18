@@ -2,7 +2,7 @@
 
 **Data Analyst** · B.Tech CSE (AI & ML), Class of 2026 · Madhya Pradesh, India
 
-I'm a fresher who loves the moment a messy dataset finally starts to make sense. I'm from Pandhurna, Madhya Pradesh, and I finished my B.Tech in CSE (AI & ML) in 2026. I work mostly in SQL, Python and Power BI, and I practise on HackerRank every day to keep my skills sharp. I treat each project as a real business question, wrong turns included: in one of them I almost counted 1,292 on-time orders as late before I caught it. Have a look at what I've built and what I found.
+I'm a fresher who loves the moment a messy dataset finally starts to make sense. I'm from Pandhurna, Madhya Pradesh, and I finished my B.Tech in CSE (AI & ML) in 2026. I work mostly in SQL, Python and Power BI, and I practise on HackerRank every day to keep my skills sharp. I treat each project as a real business question, wrong turns included. In one of them I almost counted 1,292 on-time orders as late before I caught it. I also check whether the data itself makes sense before I believe what it says. Have a look at what I've built and what I found.
 
 **Open to Data Analyst roles and internships.**
 
@@ -21,33 +21,43 @@ I'm a fresher who loves the moment a messy dataset finally starts to make sense.
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Data cleaning · Exploratory data analysis (EDA) · KPI analysis · Data visualisation · Dashboard development**
+**Data cleaning · Exploratory data analysis (EDA) · KPI analysis · Hypothesis testing · Data modelling (star schema) · Data visualisation · Dashboard development**
 
 ---
 
 ## Projects
 
-### [E-commerce Sales Analysis](https://github.com/DataWithDavis/Ecommerce-sales-analysis) · Python + Power BI
-
-1 million sales lines from an online shop in Bangladesh (2014-2021), cleaned and analysed in Python, then turned into a 3-page Power BI dashboard.
-
-- Found **1,130 customers going quiet** who each spent 85% as much as a top customer, so a reminder campaign is worth it.
-- Showed that Dhaka's lead comes from **having more stores**, not better stores: every store earns about 145K.
-- Found that **no new customers have joined since 2014**, so the business can only grow by winning new ones.
-- Caught a data-cleaning bug (a hidden space splitting one category in two) by checking Python against Power BI.
-
-[![E-commerce dashboard](https://raw.githubusercontent.com/DataWithDavis/Ecommerce-sales-analysis/main/images/powerbi_dashboard.png)](https://github.com/DataWithDavis/Ecommerce-sales-analysis)
-
 ### [Olist E-commerce Analysis](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis) · SQL + Python + Power BI
 
 I wanted to know why customers of a Brazilian online marketplace leave bad reviews, so I went through about 100,000 of their orders in MySQL and Python and built a Power BI dashboard from it.
 
-- **Late deliveries are a big problem.** The average review drops from 4.3 stars to 2.3 when an order comes late.
+- **Late deliveries are a big problem.** The average review drops from 4.3 stars to 2.3 when an order comes late. I ran a chi-square test to make sure this wasn't luck (p below 0.001).
 - **It's not just far-away customers.** I compared orders inside the same state and the gap was still there.
 - **Hardly anyone comes back.** Only 3% order a second time, and it's even less likely if their first order was late.
 - **I almost got the late orders wrong.** The promised date was saved as midnight, so 1,292 orders that arrived on the right day looked late. I caught it and fixed it.
 
 [![Olist Power BI dashboard](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis/raw/main/images/dashboard_delivery.png)](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis)
+
+### [DataCo Supply Chain Analysis](https://github.com/DataWithDavis/DataCo-Supply-Chain-Analysis) · Python + SQL + Power BI
+
+Over half of DataCo's orders arrive late, and I wanted to know why. I cleaned 180,000 order lines in Python, split them into a star schema in MySQL and built a 3-page Power BI dashboard on top.
+
+- **The promises are the problem, not the trucks.** First Class promises 1 day and takes 2. Second Class promises 2 and takes 4. With honest promises, late orders would drop from 57% to 34%, and that costs almost nothing.
+- **10 products bring in almost 90% of the profit.** Only 2 of the 118 products lose money overall.
+- **Three "findings" turned out to be how the data was made.** All the suspected fraud was bank transfer, new customers seemed to stop, and the markets sold in turns. When I dug in, each one came from how the dataset was built, so I left them out of my recommendations.
+
+[![DataCo Power BI dashboard](https://github.com/DataWithDavis/DataCo-Supply-Chain-Analysis/raw/main/images/dashboard_overview.png)](https://github.com/DataWithDavis/DataCo-Supply-Chain-Analysis)
+
+### [E-commerce Sales Analysis](https://github.com/DataWithDavis/Ecommerce-sales-analysis) · Python + Power BI
+
+1 million sales lines from an online shop in Bangladesh (2014-2021), cleaned and analysed in Python, then turned into a 3-page Power BI dashboard.
+
+- **Dhaka sells the most only because it has the most stores.** Every store earns about 145K wherever it is. An ANOVA test agreed: the small differences between divisions are just chance (p = 0.31).
+- **1,130 customers have gone quiet for 45-90 days.** They aren't small customers. They spent 11.4K each, about the same as the average customer, so a reminder is worth sending.
+- **This data probably isn't from a real shop.** Every one of the 9,191 customers bought in every single year, and sales are flat to within 1%. Real shops don't look like that, so I treated the time patterns as "nothing found" instead of making up a story about them.
+- **I caught a cleaning bug** (a hidden space splitting one category in two) because my Python numbers and my Power BI numbers didn't match.
+
+[![E-commerce dashboard](https://raw.githubusercontent.com/DataWithDavis/Ecommerce-sales-analysis/main/images/powerbi_dashboard.png)](https://github.com/DataWithDavis/Ecommerce-sales-analysis)
 
 ---
 
@@ -65,6 +75,6 @@ I wanted to know why customers of a Brazilian online marketplace leave bad revie
 | Area | Tools |
 |---|---|
 | Data & queries | SQL (MySQL), Excel |
-| Analysis | Python, pandas, NumPy, Jupyter |
+| Analysis | Python, pandas, NumPy, SciPy (chi-square, ANOVA), Jupyter |
 | Charts & dashboards | Power BI, DAX, Matplotlib, Seaborn |
 | Workflow | Git, GitHub |
