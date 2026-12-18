@@ -2,7 +2,7 @@
 
 **Data Analyst** · B.Tech CSE (AI & ML), Class of 2026 · Madhya Pradesh, India
 
-I take messy data, check it properly, and turn it into answers a business can act on. My main tools are SQL, Python and Power BI. I build projects end to end: cleaning the data, analysing it, and presenting it as a dashboard with clear recommendations.
+I'm a fresher who loves the moment a messy dataset finally starts to make sense. I'm from Pandhurna, Madhya Pradesh, and I finished my B.Tech in CSE (AI & ML) in 2026. I work mostly in SQL, Python and Power BI, and I practise on HackerRank every day to keep my skills sharp. I treat each project as a real business question, wrong turns included: in one of them I almost counted 1,292 on-time orders as late before I caught it. Have a look at what I've built and what I found.
 
 **Open to Data Analyst roles and internships.**
 
