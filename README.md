@@ -2,7 +2,7 @@
 
 **Data Analyst** · B.Tech CSE (AI & ML), Class of 2026 · Madhya Pradesh, India
 
-I'm a fresher who loves the moment a messy dataset finally starts to make sense. I'm from Pandhurna, Madhya Pradesh, and I finished my B.Tech in CSE (AI & ML) in 2026. I work mostly in SQL, Python and Power BI, and I practise on HackerRank every day to keep my skills sharp. I treat each project as a real business question, wrong turns included. In one of them I almost counted 1,292 on-time orders as late before I caught it. I also check whether the data itself makes sense before I believe what it says. Have a look at what I've built and what I found.
+I'm a fresher who loves the moment a messy dataset finally starts to make sense. I'm from Pandhurna, Madhya Pradesh, and I finished my B.Tech in CSE (AI & ML) in 2026. I work mostly in SQL, Python and Power BI, and I practise on HackerRank every day to keep my skills sharp. I treat each project as a real business question, wrong turns included. In one of them I almost counted 1,292 on-time orders as late before I caught it. I also check whether the data itself makes sense before I believe what it says. My projects cover air pollution, online shopping and deliveries. Have a look at what I've built and what I found.
 
 **Open to Data Analyst roles and internships.**
 
@@ -26,6 +26,17 @@ I'm a fresher who loves the moment a messy dataset finally starts to make sense.
 ---
 
 ## Projects
+
+### [India Air Quality and the 2020 Lockdown](https://github.com/DataWithDavis/India-Air-Quality-Lockdown) · Python + SQL + Power BI
+
+Everyone said the 2020 lockdown cleaned India's air. I wanted to check, so I compared PM2.5 (very small dust and smoke particles) in 18 cities with the same dates in 2019.
+
+- **The air did get cleaner.** PM2.5 fell 36% on average, and a paired t-test says a drop this big is very unlikely to be chance.
+- **But it was already 16% lower before the lockdown started.** So the lockdown can't explain the whole drop.
+- **I can't prove the lockdown caused the rest.** I ran the same check on 2018 and 2019, and the numbers moved almost as much with no lockdown.
+- **Mumbai hardly changed.** Its PM2.5 stayed at about 20, even though NO2, a gas that comes mostly from vehicles, fell by 54%.
+
+[![Air quality Power BI dashboard](https://github.com/DataWithDavis/India-Air-Quality-Lockdown/raw/main/images/dashboard_lockdown.png)](https://github.com/DataWithDavis/India-Air-Quality-Lockdown)
 
 ### [Olist E-commerce Analysis](https://github.com/DataWithDavis/Olist-Ecommerce-Analysis) · SQL + Python + Power BI
 
@@ -75,6 +86,6 @@ Over half of DataCo's orders arrive late, and I wanted to know why. I cleaned 18
 | Area | Tools |
 |---|---|
 | Data & queries | SQL (MySQL), Excel |
-| Analysis | Python, pandas, NumPy, SciPy (chi-square, ANOVA), Jupyter |
+| Analysis | Python, pandas, NumPy, SciPy (t-test, chi-square, ANOVA), Jupyter |
 | Charts & dashboards | Power BI, DAX, Matplotlib, Seaborn |
 | Workflow | Git, GitHub |
