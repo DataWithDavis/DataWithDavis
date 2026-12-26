@@ -63,7 +63,7 @@ Over half of DataCo's orders arrive late, and I wanted to know why. I cleaned 18
 
 1 million sales lines from an online shop in Bangladesh (2014-2021), cleaned and analysed in Python, then turned into a 3-page Power BI dashboard.
 
-- **Dhaka sells the most only because it has the most stores.** Every store earns about 145K wherever it is. An ANOVA test agreed: the small differences between divisions are just chance (p = 0.31).
+- **Dhaka sells the most only because it has the most stores.** Every store earns about 145K wherever it is.
 - **1,130 customers have gone quiet for 45-90 days.** They aren't small customers. They spent 11.4K each, about the same as the average customer, so a reminder is worth sending.
 - **This data probably isn't from a real shop.** Every one of the 9,191 customers bought in every single year, and sales are flat to within 1%. Real shops don't look like that, so I treated the time patterns as "nothing found" instead of making up a story about them.
 - **I caught a cleaning bug** (a hidden space splitting one category in two) because my Python numbers and my Power BI numbers didn't match.
@@ -86,6 +86,6 @@ Over half of DataCo's orders arrive late, and I wanted to know why. I cleaned 18
 | Area | Tools |
 |---|---|
 | Data & queries | SQL (MySQL), Excel |
-| Analysis | Python, pandas, NumPy, SciPy (t-test, chi-square, ANOVA), Jupyter |
+| Analysis | Python, pandas, NumPy, SciPy (t-test, chi-square), Jupyter |
 | Charts & dashboards | Power BI, DAX, Matplotlib, Seaborn |
 | Workflow | Git, GitHub |
